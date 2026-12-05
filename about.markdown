@@ -20,7 +20,6 @@ These are the blogs, articles and news-links that I read:
 - [DawnNews](https://www.dawn.com/)
 - [NYT](https://www.nytimes.com/)
 - [Chess](https://vole.wtf/kilobytes-gambit/)
-- [CodeBlog](https://mbuffett.com/posts)
 - [BroBible](https://www.artofmanliness.com/)
 - [SportsSchedule](https://www.foxsports.com/scores)
 - [MathPuzzles](https://www.cut-the-knot.org/)
