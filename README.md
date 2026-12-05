@@ -4,13 +4,11 @@ personal blog site
 
 ## Things to do
 
-- []  Three services are to be provided: One of them is the `subscription` button. 
-      The user clicks, add email and gets a thank you message in return. Then any time
-      a new post drops, the user gets the notification.
+- []  ~~Three services are to be provided: One of them is the `subscription` button.The user clicks, add email and gets a thank you message in return. Then any time a new post drops, the user gets the notification.~~
 
-- []  Donate Button: This depends on the coffee emoji and setting.
+- []  ~~Donate Button: This depends on the coffee emoji and setting.~~
 
-- [] Add the Soundcloud link to the main page.
+- [] Add the Soundcloud link to the main page!!!!!!!!!!!!
 
   ### References
 
