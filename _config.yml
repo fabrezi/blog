@@ -19,12 +19,12 @@
 # in the templates via {{ site.myvariable }}.
 
 title: BLOGS
-email: fkhan14@students.kennesaw.edu
+#email: fkschon@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   programmar, ex-disc jockey, activist.
 baseurl: "/blog" # the subpath of your site, e.g. /blog
 url: "https://mogulblog.com" # the base hostname & protocol for your site, e.g. http://example.com
-#instagram_username: "moguldaone"
+instagram_username: "moguldaone"
 #linkedin_username: "fareed-khan-869031138"
 
 #defaults:
