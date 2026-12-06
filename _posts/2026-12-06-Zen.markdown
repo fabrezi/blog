@@ -23,7 +23,7 @@ He taught me the following:
 
 3. Any software repo that consist of Docker is already useless. Garbage as he described. I didn't get his wisdom, but the master was on to something.
 
-4. If there a bug, then nuke the system. It means that you should remove components of the code until the bug can be isolated and treated promptly. Similar to divide and conquer and a precise surgery.
+4. If there is a bug, then nuke the system. It means that you should remove components of the code until the bug can be isolated and treated promptly. Similar to divide and conquer and a precise surgery.
 
 5. Linux is great. This is quite obvious. 
 
@@ -35,7 +35,7 @@ He taught me the following:
 
 9. Become code literate. It is not enough to write code but one must learn to read others code too.
 
-10. Documentation must be neccessary, well-defined, clear instructions and ease to follow. Git documentation is horrific. 
+10. Documentation must be neccessary, well-defined, clear instructions and ease to follow. Git documentation is horrific while Angular is clear and ease to read.
 
 11. His favorite game were Factorio and Minecraft. These games simulate real life.
 
