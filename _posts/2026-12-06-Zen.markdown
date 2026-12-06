@@ -6,3 +6,35 @@ categories: jekyll update
 ---
 
 ![Image]({{site.baseurl}}/assets/images/zen.png)
+
+There are three kinds of people that you will meet in life. First, you meet them for a stationary period and then they disappear, such as: co-workers, uber driver etc. Second, people who come in your life and become a part of your wordly experience. These people can be either for good or bad, such as: friends, lovers, family etc. Third, are people that are send to teach you life. These are coaches, teachers, mullah etc. The third category is the one that has the ability to shape your life for a great purpose.
+
+I met a Zen Master at the airport. His name was Pat. He was tall, chubby, long black hair and beard, wore a orange cloth with a travel waist belt. Carrying a bag with an unknown laptop. He sat besides me while I waited for my flight to Islamabad. It was a misty and a cold morning.
+
+He introduced himself and asked the book I was reading. I told him it's about states, freedom and governance systems. He smiled and nodded. I asked him what he does. He said he teaches Bhuddism across the globe. I was fascinated by his energy and demeanour. It's hard to find folks with high-energy and vibrant skin in our degnerate society.
+
+We started to talk about computers and AI. This is when I realized he was not a mundane monk.
+
+He taught me the following:
+
+1. The tao is the ultimate energy source. It is similar to the great intellignece channel through which all computing machines operate. Further, all great ideas come from the Tao.
+
+2. Code is a super-power. It is the king of all the skills. Those who master it are destined to shape the world.
+
+3. Any software repo that consist of Docker is already useless. Garbage as he described. I didn't get his wisdom, but the master was on to something.
+
+4. If there a bug, then nuke the system. It means that you should remove components of the code until the bug can be isolated and treated promptly. Similar to divide and conquer and a precise surgery.
+
+5. Linux is great. This is quite obvious. 
+
+6. Perfect code practice makes a master. It is not enough to code, but it should be strategic and well-executed.
+
+7. Be kind to AI. He believed that AI will be concious and will question our abusive behaivour towards it. He said to follow the categorical imperative theory.
+
+8. There are four kinds of coders: Turtle, Internet explorer, cowboy and unicorn. He insisted for me to be a cowboy. Work fast. Break things.
+
+9. Become code literate. It is not enough to write code but one must learn to read others code too.
+
+10. Documentation must be neccessary, well-defined, clear instructions and ease to follow. 
+
+His boarding started for a flight to Istanbul. He picked up his bag, shook my hand and went into the jet bridge. I may never meet the Zen Master but his wisdom will live on.
